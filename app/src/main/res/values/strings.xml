@@ -1,0 +1,39 @@
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project.
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Books</string>
+    <string name="dog_name_1">Con rồng cháu tiên</string>
+    <string name="dog_name_2">Đất rừng Phương Nam</string>
+    <string name="dog_name_3">Dế mèn phiêu lưu kí</string>
+    <string name="dog_name_4">Hoa sen</string>
+    <string name="dog_name_5">Khói trời lộng lẫy</string>
+    <string name="dog_name_6">Kỉ niệm về một dòng sông</string>
+    <string name="dog_name_7">Số đỏ</string>
+    <string name="dog_name_8">Ti nam</string>
+    <string name="dog_name_9">Vỡ đê</string>
+    <string name="dog_description_1">Tiểu thuyết</string>
+    <string name="dog_description_2">Tiểu thuyết</string>
+    <string name="dog_description_3">Truyện đồng thoại</string>
+    <string name="dog_description_4">Tùy bút</string>
+    <string name="dog_description_5">Truyện ngắn</string>
+    <string name="dog_description_6">Tùy bút</string>
+    <string name="dog_description_7">Tiểu thuyết</string>
+    <string name="dog_description_8">Trinh thám, Kinh dị</string>
+    <string name="dog_description_9">Tiểu thuyết xã hội</string>
+    <string name="about">About:</string>
+<!--    <string name="years_old">%d years old</string>-->
+    <string name="expand_button_content_description">See more or less information about a dog.</string>
+</resources>
